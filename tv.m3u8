@@ -141,10 +141,9 @@ https://livetv.shamon-cable.net:8443/StarGold/index.m3u8
 https://d75dqofg5kmfk.cloudfront.net/bpk-tv/Andpictures/default/andpictures.m3u8
 #EXTINF:-1 tvg-id="AllTimeMovies.in@SD" tvg-name="All Time Movies (576p)" tvg-logo="https://yt3.googleusercontent.com/U4INXhwmEUOABHoemQBpI6C9t4jb9iBmDvZ3ZT3lAb9Au_jVl32NL8XDpy-9cBjRJ2LP69Ovzg=s900-c-k-c0x00ffffff-no-rj" group-title="Hindi Movies",All Time Movies (576p)
 https://fta.ektv.in/live/54/54_0.m3u8
-#EXTINF:-1 tvg-id="B4UKadak.in@SD" tvg-name="B4U Kadak (1080p)" tvg-logo="https://dtil.tmsimg.com/assets/s142695_ld_h15_aa.png?lock=720x540" group-title="Hindi Movies",B4U Kadak (1080p)
-https://amg00877-b4unew-amg00877c4-xiaomi-in-5473.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="PC6F-JQBv9knK3AHlTUO" tvg-name="B4U Movies APAC" tvg-logo="https://assets-prod.services.toffeelive.com/PC6F-JQBv9knK3AHlTUO/posters/fb0243ba-39a0-4101-a78c-c197be550c6c.webp" group-title="Hindi Movies",B4U Movies APAC
-https://toffee.aliflaila.live/channel/27.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Star Gold Thrills" tvg-logo="" tvg-language="hin" group-title="Hindi Movies",Star Gold Thrills
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+http://103.17.193.159:5001/live/3098.m3u8
 #EXTINF:-1 tvg-id="Ii5_-JQBv9knK3AHLDV3" tvg-name="Sony MAX 2" tvg-logo="https://assets-prod.services.toffeelive.com/Ii5_-JQBv9knK3AHLDV3/posters/d961cc87-81b6-4b30-8414-8c0af2774818.webp" group-title="Hindi Movies",Sony MAX 2
 https://toffee.aliflaila.live/channel/57.m3u8
 #EXTINF:-1 tvg-name="Sony Max 2 UK(BD)" group-title="Hindi Movies",Sony Max 2 UK(BD)
