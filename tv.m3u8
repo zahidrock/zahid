@@ -11,6 +11,9 @@ https://box.bbaria.net:8083/Jalsha_Movie/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Jalsha Movies HD" tvg-logo="" group-title="Kolkata Movies",Jalsha Movies HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/132121.m3u8
+#EXTINF:-1 tvg-id="DTVUSA.us@SD" tvg-name="Dtv Usa" tvg-logo="" tvg-language="ben" group-title="Bangladesh",Dtv Usa
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.dtvusa.com/dtv/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="B Prime Bangla" tvg-logo="" group-title="Bangladesh",B Prime Bangla
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://ranacable.duckdns.org/Bprimebangla/tracks-v1a1/mono.m3u8
