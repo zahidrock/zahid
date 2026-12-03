@@ -235,4 +235,9 @@ http://hometv.biz.id/live/0505779903/0505779903/22773.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Charlie - Silent Movies" tvg-logo="" tvg-language="eng" group-title="English Movies",Charlie - Silent Movies
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 9; S905X Build/PPR1.180610.011
 https://6f67b0c8e6c147a1aa76a80e1ad96f1e.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/TCL_CharlieSilentMovies/playlist.m3u8?device_model=LiveTV-OPEN-MARKET&app_version=2.31.00_11429b2_250909&network_name=tinykernel&app_domain=tcl.com&app_cat=IAB1-22&dnt=1&TDID=LiveTV-OPEN-MARKET&gdpr=0&app_name=LiveTV&device_make=&coppa=0&app_bundle=com.tcl.livetv&app_store_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.tcl.livetv&us_privacy=1---&GdprConsent=&ifa_type=aaid&did=b3f9d1a6-728c-4e5b-9a4d-f1c2b3a4e5f6
-
+#EXTINF:-1 tvg-id="" tvg-name="Cartoon Network HD" tvg-logo="" group-title="Kids & Animation",Cartoon Network HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://drk6xq0vhn.gpcdn.net/hls/cn_hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Cartoon Network Hindi" tvg-logo="" tvg-language="hin" group-title="Kids & Animation",Cartoon Network Hindi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+http://103.17.193.159:5001/live/816.m3u8
