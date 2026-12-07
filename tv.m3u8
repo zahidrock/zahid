@@ -241,3 +241,6 @@ https://drk6xq0vhn.gpcdn.net/hls/cn_hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Cartoon Network Hindi" tvg-logo="" tvg-language="hin" group-title="Kids & Animation",Cartoon Network Hindi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 http://103.17.193.159:5001/live/816.m3u8
+#EXTINF:-1 tvg-id="Pogo.in" tvg-name="Pogo" tvg-logo="" group-title="Kids & Animation",Pogo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://puttyroot.github.io/attempt/m3u8/POGO.m3u8
